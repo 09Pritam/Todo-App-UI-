@@ -1,0 +1,31 @@
+.note-new{
+    background-color: rgb(237, 197, 124);
+  border-radius: 10px;
+  color: black;
+  padding: 1rem;
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;}
+
+textarea{
+    border: none;
+    resize: none;
+    background-color: rgb(237, 197, 124);
+    outline: none;}
+
+
+.save{
+    background-color: aliceblue;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;}
+   
+.save:hover{                                  /*pseudo class concept*/
+    background-color: grey;
+    cursor: pointer;}
+
+.note-footer{
+ display: flex;
+  align-items: center;
+  justify-content: space-between;}

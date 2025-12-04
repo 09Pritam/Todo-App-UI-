@@ -1,0 +1,37 @@
+.dark-mode{
+    background-color: black;
+}
+
+.dark-mode h1{
+    color: aliceblue;
+}
+
+.container{
+  max-width: 960px;
+margin-right: auto;
+margin-left: auto;
+padding-left: 15px;
+padding-right: 15px;
+min-height: 100vh;
+}
+
+
+
+.note{
+  background-color: rgb(221, 213, 108);
+  border-radius: 10px;
+  color: black;
+  padding: 1rem;
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  white-space: pre-wrap;      /*keep any space that is added to the text*/
+}
+
+.footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}

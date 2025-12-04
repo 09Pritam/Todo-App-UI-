@@ -1,0 +1,17 @@
+.search{
+    display: flex;
+    align-items: center;
+    background-color: rgb(240, 237, 237);
+    border-radius: 17px;
+    padding: 6px;
+    margin-bottom: 1.6em;
+}
+
+.search input{
+    border: none;
+    background-color: rgb(240, 237, 237); 
+}
+
+.search input:focus{
+    outline: none;
+}
